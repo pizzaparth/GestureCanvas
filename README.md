@@ -1,4 +1,4 @@
-# Air Paint
+# Gesture Canvas
 
 A real-time, gesture-controlled drawing application that lets you paint on a virtual canvas using nothing but your hand in front of a webcam. Air Paint uses MediaPipe for hand landmark detection and OpenCV for rendering, recognizing a pinch gesture between your index finger and thumb to act as a pen.
 
