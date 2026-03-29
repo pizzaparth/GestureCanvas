@@ -241,6 +241,7 @@ def update_pinch_state(dist: float, current_drawing: bool) -> bool:
       - between thresholds       → keep current state
     """
     if dist < PINCH_DRAW_DIST:
+        print("yup it works.")
         return True
     if dist > PINCH_STOP_DIST:
         return False
@@ -376,6 +377,7 @@ def get_screen_resolution() -> Tuple[int, int]:
 
                 m = re.search(r"(\d+)x(\d+)\+", line)
                 if m:
+                    print("okay, seems like ti words")
                     return int(m.group(1)), int(m.group(2))
     except Exception:
         pass
@@ -437,7 +439,7 @@ def main() -> None:
     canvas = initialize_canvas(cam_w, cam_h)
     state = AppState(frame_w=cam_w, frame_h=cam_h)
     setup_windows(screen_w, screen_h)
-
+    print("it is working")
     was_pinching = False  # previous frame's pinch state (for pen-lift detection)
 
     print("[INFO] Air Paint running — press 'Q' to quit, 'S' to save canvas.")
